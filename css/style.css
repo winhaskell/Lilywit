@@ -821,3 +821,131 @@ body {
 #bookingResult .booking-code-box strong {
     color: #F53166 !important;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contact Panel */
+.contact-panel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 35px 40px;
+    background: #FFF8F9;
+    border: 1px solid #F0DDE2;
+    border-radius: 14px;
+}
+
+/* Left: Contact Information */
+.contact-info {
+    flex: 1;
+    text-align: left;
+}
+
+.contact-info h3 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #B66E85;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    color: #777;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.contact-phone {
+    display: inline-block;
+    color: #B66E85;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.contact-phone:hover {
+    color: #8F5268;
+}
+
+/* Right: QR Code */
+.contact-qr {
+    width: 190px;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.qr-title {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #B66E85;
+    margin-bottom: 10px;
+}
+
+.qr-frame {
+    width: 145px;
+    height: 145px;
+    margin: 0 auto;
+    padding: 8px;
+    background: #FFFFFF;
+    border: 1px solid #E8C5CF;
+    border-radius: 10px;
+}
+
+.qr-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.qr-caption {
+    display: block;
+    color: #888;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .contact-panel {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 18px;
+        gap: 25px;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .contact-info h3 {
+        font-size: 25px;
+    }
+
+    .contact-qr {
+        width: 100%;
+    }
+}
