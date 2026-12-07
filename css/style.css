@@ -255,23 +255,24 @@ body {
     color: #795B65;
     padding: 22px 15px;
     text-align: center;
-    font-size: 12px;
+    font-size: 14px;
 }
 
 .footer p {
     color: #795B65;
-    margin-bottom: 6px;
+    font-size: 14px;
+    margin-bottom: 8px;
 }
 
 .footer a {
     color: #B66E85;
     text-decoration: none;
+    font-weight: 600;
 }
 
 .footer a:hover {
     color: #8F5268;
 }
-
 
 
 
