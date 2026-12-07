@@ -540,7 +540,7 @@ body {
 .booking-code-box {
     margin: 20px 0;
     padding: 18px;
-    background: #F6E5E8;
+    background: #D98FA3;
     text-align: center;
     border-radius: 4px;
 }
@@ -625,7 +625,7 @@ body {
 
 .booking-section .booking-info {
     background: #F6E5E8 !important;
-    color: #F6E5E8 !important;
+    color: #D98FA3 !important;
 }
 
 .booking-section .booking-info h3 {
@@ -699,12 +699,12 @@ body {
 #bookingResult {
     background-color: #F6E5E8 !important;
     border: 1px solid #E8C5CF;
-    color: #F6E5E8;
+    color: #D98FA3;
 }
 
 #bookingResult h3,
 #bookingResult h4 {
-    color: #F6E5E8;
+    color: #D98FA3;
 }
 
 #bookingResult p {
