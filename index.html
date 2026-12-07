@@ -145,14 +145,214 @@
     </div>
 </section>
 
+
+
+
+
+
+
 <section id="booking" class="booking-section">
     <div class="container">
-        <p class="eyebrow">YOUR EXPERIENCE STARTS HERE</p>
-        <h2>预约一次专属眼镜体验</h2>
-        <p>欢迎联系门店，咨询产品与到店安排。</p>
-        <a href="#contact" class="btn btn-light">预约到店咨询</a>
+
+        <div class="section-heading">
+            <span class="section-eyebrow">BOOK YOUR EXPERIENCE</span>
+            <h2>预约到店 <span>BOOK AN APPOINTMENT</span></h2>
+            <p>
+                Your Style. Your Time. Your LILYWIT Experience.
+                <br>
+                预约到店，体验专业验光与个性化眼镜搭配服务。
+            </p>
+        </div>
+
+        <div class="booking-wrapper">
+
+            <div class="booking-info">
+                <span class="booking-number">01 / APPOINTMENT</span>
+
+                <h3>发现适合你的<br>眼镜风格</h3>
+
+                <p>
+                    无论是日常佩戴、商务形象还是时尚搭配，
+                    LILYWIT 都期待为你提供专业的眼镜服务。
+                </p>
+
+                <div class="booking-feature">
+                    <span class="feature-icon">01</span>
+                    <div>
+                        <h4>专业验光咨询</h4>
+                        <p>了解视力需求与佩戴习惯</p>
+                    </div>
+                </div>
+
+                <div class="booking-feature">
+                    <span class="feature-icon">02</span>
+                    <div>
+                        <h4>个性化眼镜搭配</h4>
+                        <p>根据脸型与风格选择镜框</p>
+                    </div>
+                </div>
+
+                <div class="booking-feature">
+                    <span class="feature-icon">03</span>
+                    <div>
+                        <h4>到店专属体验</h4>
+                        <p>提前预约，合理安排到店时间</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="booking-form-container">
+
+                <h3>预约信息</h3>
+                <p class="booking-form-subtitle">
+                    请填写以下信息，我们将为你生成预约申请编号。
+                </p>
+
+                <form id="bookingForm">
+
+                    <div class="form-group">
+                        <label for="bookingName">姓名 NAME *</label>
+                        <input
+                            type="text"
+                            id="bookingName"
+                            name="name"
+                            placeholder="请输入您的姓名"
+                            maxlength="40"
+                            autocomplete="name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingPhone">联系电话 PHONE *</label>
+                        <input
+                            type="tel"
+                            id="bookingPhone"
+                            name="phone"
+                            placeholder="请输入手机号码"
+                            maxlength="25"
+                            autocomplete="tel"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingDate">预约日期 DATE *</label>
+                        <input
+                            type="date"
+                            id="bookingDate"
+                            name="date"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingTime">预约时段 TIME *</label>
+                        <select id="bookingTime" name="time" required>
+                            <option value="">请选择预约时段</option>
+                            <option value="上午">上午时段</option>
+                            <option value="下午">下午时段</option>
+                            <option value="晚上">晚上时段</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bookingMessage">
+                            预约需求 MESSAGE
+                        </label>
+                        <textarea
+                            id="bookingMessage"
+                            name="message"
+                            rows="3"
+                            maxlength="300"
+                            placeholder="例如：验光咨询、镜框挑选、眼镜定制等"></textarea>
+                    </div>
+
+                    <div class="booking-consent">
+                        <input
+                            type="checkbox"
+                            id="bookingConsent"
+                            required>
+                        <label for="bookingConsent">
+                            我同意门店为处理本次预约申请而使用上述联系信息。
+                        </label>
+                    </div>
+
+                    <button type="submit" class="booking-submit">
+                        预约到店 · SUBMIT APPOINTMENT
+                    </button>
+
+                </form>
+
+                <div id="bookingResult"
+                     class="booking-result"
+                     aria-live="polite"
+                     hidden>
+
+                    <div class="booking-success-icon">✓</div>
+
+                    <h3>预约申请已生成</h3>
+
+                    <p class="booking-result-note">
+                        请保存以下预约编号，并联系门店确认。
+                        预约以门店最终确认为准。
+                    </p>
+
+                    <div class="booking-code-box">
+                        <span>YOUR BOOKING CODE</span>
+                        <strong id="bookingCode">LW-00000000-000000</strong>
+                    </div>
+
+                    <div id="bookingSummary"
+                         class="booking-summary"></div>
+
+                    <button type="button"
+                            id="copyBookingCode"
+                            class="booking-action">
+                        复制预约编号
+                    </button>
+
+                    <button type="button"
+                            id="copyBookingDetails"
+                            class="booking-action booking-action-secondary">
+                        复制完整预约信息
+                    </button>
+
+                    <a id="bookingSms"
+                       class="booking-action booking-action-secondary"
+                       href="#"
+                       hidden>
+                        短信联系门店
+                    </a>
+
+                    <a id="bookingCall"
+                       class="booking-action booking-action-secondary"
+                       href="#"
+                       hidden>
+                        电话联系门店
+                    </a>
+
+                </div>
+
+                <p class="booking-privacy-note">
+                    提示：本页面生成的是预约申请编号，不代表预约已经确认。
+                    请以门店工作人员的回复为准。
+                </p>
+
+            </div>
+        </div>
     </div>
 </section>
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
 <section id="contact" class="section">
     <div class="container contact-grid">
