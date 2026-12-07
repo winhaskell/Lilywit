@@ -692,3 +692,27 @@ body {
 .booking-feature p {
     text-align: left !important;
 }
+
+
+
+/* Booking Result - Light Rose Pink */
+#bookingResult {
+    background-color: #F6E5E8 !important;
+    border: 1px solid #E8C5CF;
+    color: #514047;
+}
+
+#bookingResult h3,
+#bookingResult h4 {
+    color: #514047;
+}
+
+#bookingResult p {
+    color: #765F68;
+}
+
+#bookingResult .booking-code {
+    background-color: #FFFDFB;
+    color: #B66E85;
+    border: 1px solid #E8C5CF;
+}
