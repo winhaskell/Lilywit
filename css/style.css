@@ -304,7 +304,7 @@ body {
 .booking-section {
     padding: 100px 0;
     background: #FFF8F8;
-    color: #514047;
+    color: #F6E5E8;
 }
 
 .booking-section .section-heading {
@@ -365,7 +365,7 @@ body {
 }
 
 .booking-info h3 {
-    color: #514047;
+    color: #F6E5E8;
     font-size: 32px;
     line-height: 1.5;
     margin: 25px 0 20px;
@@ -392,7 +392,7 @@ body {
 }
 
 .booking-feature h4 {
-    color: #514047;
+    color: #F6E5E8;
     font-size: 15px;
     margin: 0 0 8px;
 }
@@ -408,7 +408,7 @@ body {
 }
 
 .booking-form-container > h3 {
-    color: #514047;
+    color: #F6E5E8;
     font-size: 25px;
     margin-bottom: 10px;
 }
@@ -540,7 +540,7 @@ body {
 .booking-code-box {
     margin: 20px 0;
     padding: 18px;
-    background: #514047;
+    background: #F6E5E8;
     text-align: center;
     border-radius: 4px;
 }
@@ -625,11 +625,11 @@ body {
 
 .booking-section .booking-info {
     background: #F6E5E8 !important;
-    color: #514047 !important;
+    color: #F6E5E8 !important;
 }
 
 .booking-section .booking-info h3 {
-    color: #514047 !important;
+    color: #F6E5E8 !important;
 }
 
 .booking-section .booking-info > p {
@@ -641,7 +641,7 @@ body {
 }
 
 .booking-section .booking-feature h4 {
-    color: #514047 !important;
+    color: #F6E5E8 !important;
 }
 
 .booking-section .booking-feature p {
