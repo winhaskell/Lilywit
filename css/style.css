@@ -992,3 +992,96 @@ body {
         width: 100%;
     }
 }
+
+
+
+
+
+
+
+/* ABOUT LILYWIT */
+.about-section {
+    padding: 75px 20px;
+    background-color: #F6E5E8;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.about-label {
+    display: block;
+    color: #B66E85;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.about-content h2 {
+    color: #795B65;
+    font-size: 30px;
+    line-height: 1.6;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.about-divider {
+    width: 45px;
+    height: 2px;
+    background: #B66E85;
+    margin: 0 auto 25px;
+}
+
+.about-content > p {
+    color: #795B65;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.about-philosophy {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #E8C5CF;
+}
+
+.about-philosophy h3 {
+    color: #B66E85;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.about-philosophy p {
+    color: #987984;
+    font-size: 12px;
+    letter-spacing: 1px;
+    line-height: 1.8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .about-section {
+        padding: 55px 20px;
+    }
+
+    .about-content h2 {
+        font-size: 25px;
+    }
+
+    .about-content > p {
+        font-size: 14px;
+    }
+
+    .about-philosophy h3 {
+        font-size: 18px;
+    }
+
+    .about-philosophy p {
+        font-size: 11px;
+    }
+}
