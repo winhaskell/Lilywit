@@ -1,0 +1,291 @@
+
+:root {
+    --navy: #172B3A;
+    --gold: #C5A46D;
+    --cream: #F7F5F0;
+    --white: #FFFFFF;
+    --text: #333333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    color: var(--text);
+    line-height: 1.8;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+.header {
+    background: var(--white);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,.05);
+}
+
+.nav-container {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 22px;
+}
+
+.nav-menu a {
+    color: var(--navy);
+    font-size: 12px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-menu a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 660px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(15,30,43,.75), rgba(15,30,43,.08)),
+        url("../images/hero.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1180px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: var(--gold);
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.section {
+    padding: 100px 0;
+}
+
+.section h2,
+.booking-section h2 {
+    font-size: 36px;
+    color: var(--navy);
+    margin-bottom: 25px;
+}
+
+.about-grid,
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-image {
+    min-height: 380px;
+    background: url("../images/about.jpg") center/cover;
+}
+
+.light-section {
+    background: var(--cream);
+}
+
+.service-grid,
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.service-card,
+.price-card {
+    padding: 30px 22px;
+    background: white;
+    border: 1px solid #eee;
+}
+
+.service-card h3,
+.price-card h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.product-image {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 18px;
+}
+
+.product-one {
+    background-image: url("../images/collection-01.jpg");
+}
+
+.product-two {
+    background-image: url("../images/collection-02.jpg");
+}
+
+.product-three {
+    background-image: url("../images/service.jpg");
+}
+
+.product-card h3 {
+    color: var(--navy);
+}
+
+.pricing-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.price-card strong {
+    display: block;
+    margin-top: 25px;
+    color: var(--gold);
+}
+
+.featured {
+    border: 1px solid var(--gold);
+}
+
+.booking-section {
+    padding: 100px 0;
+    text-align: center;
+    background: var(--navy);
+    color: white;
+}
+
+.booking-section h2 {
+    color: white;
+}
+
+.btn-light {
+    background: white;
+    color: var(--navy);
+}
+
+.contact-panel {
+    background: var(--cream);
+    padding: 50px;
+    color: var(--navy);
+}
+
+.footer {
+    padding: 30px 15px;
+    background: #101F2B;
+    color: #ddd;
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px 5%;
+        gap: 15px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 540px;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .collection-grid,
+    .pricing-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 260px;
+    }
+}
