@@ -616,3 +616,39 @@ body {
         font-size: 17px;
     }
 }
+
+
+
+
+
+/* LILYWIT Booking - Light Pink Left Panel */
+
+.booking-section .booking-info {
+    background: #F6E5E8 !important;
+    color: #514047 !important;
+}
+
+.booking-section .booking-info h3 {
+    color: #514047 !important;
+}
+
+.booking-section .booking-info > p {
+    color: #765F68 !important;
+}
+
+.booking-section .booking-number {
+    color: #B66E85 !important;
+}
+
+.booking-section .booking-feature h4 {
+    color: #514047 !important;
+}
+
+.booking-section .booking-feature p {
+    color: #765F68 !important;
+}
+
+.booking-section .feature-icon {
+    color: #B66E85 !important;
+    border-color: #D98FA3 !important;
+}
