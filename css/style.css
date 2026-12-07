@@ -652,3 +652,43 @@ body {
     color: #B66E85 !important;
     border-color: #D98FA3 !important;
 }
+
+
+
+
+/* Booking Features - Left Alignment */
+
+.booking-info {
+    text-align: left !important;
+}
+
+.booking-info .booking-number {
+    display: block;
+    text-align: left;
+}
+
+.booking-info h3 {
+    text-align: left;
+}
+
+.booking-info > p {
+    text-align: left;
+}
+
+.booking-feature {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: left !important;
+    gap: 18px;
+}
+
+.booking-feature .feature-icon {
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.booking-feature h4,
+.booking-feature p {
+    text-align: left !important;
+}
