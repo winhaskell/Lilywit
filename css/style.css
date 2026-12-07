@@ -699,12 +699,12 @@ body {
 #bookingResult {
     background-color: #F6E5E8 !important;
     border: 1px solid #E8C5CF;
-    color: #514047;
+    color: #F6E5E8;
 }
 
 #bookingResult h3,
 #bookingResult h4 {
-    color: #514047;
+    color: #F6E5E8;
 }
 
 #bookingResult p {
