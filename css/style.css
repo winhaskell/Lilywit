@@ -716,3 +716,38 @@ body {
     color: #B66E85;
     border: 1px solid #E8C5CF;
 }
+
+
+
+
+/* LILYWIT Booking Information Colors */
+
+.booking-info {
+    background-color: #F6E5E8 !important;
+    color: #514047 !important;
+}
+
+.booking-info h3 {
+    color: #514047 !important;
+}
+
+.booking-info > p {
+    color: #8A737C !important;
+}
+
+.booking-feature h4 {
+    color: #765F68 !important;
+}
+
+.booking-feature p {
+    color: #8A737C !important;
+}
+
+.booking-number {
+    color: #B66E85 !important;
+}
+
+.feature-icon {
+    color: #B66E85 !important;
+    border-color: #D98FA3 !important;
+}
