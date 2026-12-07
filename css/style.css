@@ -231,13 +231,55 @@ body {
     color: var(--navy);
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .footer {
-    padding: 30px 15px;
-    background: #101F2B;
-    color: #ddd;
+    background-color: #F6E5E8;
+    color: #795B65;
+    padding: 22px 15px;
     text-align: center;
     font-size: 12px;
 }
+
+.footer p {
+    color: #795B65;
+    margin-bottom: 6px;
+}
+
+.footer a {
+    color: #B66E85;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #8F5268;
+}
+
+
+
+
+
+
+
+
+
 
 @media (max-width: 900px) {
     .menu-toggle {
