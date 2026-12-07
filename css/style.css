@@ -751,3 +751,73 @@ body {
     color: #B66E85 !important;
     border-color: #D98FA3 !important;
 }
+
+
+
+
+
+/* =========================================
+   LILYWIT - Rose Pink Booking Theme
+========================================= */
+
+/* Left panel background */
+.booking-section .booking-info {
+    background-color: #F6E5E8 !important;
+    color: #514047 !important;
+    text-align: left !important;
+}
+
+/* Main heading */
+.booking-section .booking-info h3 {
+    color: #F53166 !important;
+}
+
+/* Description */
+.booking-section .booking-info > p {
+    color: #765F68 !important;
+}
+
+/* Numbers 01 / 02 / 03 */
+.booking-section .booking-number {
+    color: #F53166 !important;
+}
+
+/* Feature titles */
+.booking-section .booking-feature h4 {
+    color: #F53166 !important;
+}
+
+/* Feature descriptions */
+.booking-section .booking-feature p {
+    color: #765F68 !important;
+}
+
+/* Feature icons */
+.booking-section .feature-icon {
+    color: #F53166 !important;
+    border-color: #F53166 !important;
+}
+
+/* Booking form heading */
+.booking-form-container > h3 {
+    color: #F53166 !important;
+}
+
+/* Booking result heading and text */
+#bookingResult h3 {
+    color: #F53166 !important;
+}
+
+#bookingResult p {
+    color: #765F68 !important;
+}
+
+/* Booking code */
+#bookingResult .booking-code-box {
+    background-color: #F6E5E8 !important;
+}
+
+#bookingResult .booking-code-box span,
+#bookingResult .booking-code-box strong {
+    color: #F53166 !important;
+}
