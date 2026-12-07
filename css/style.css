@@ -450,7 +450,7 @@ body {
 .booking-form-container input:focus,
 .booking-form-container select:focus,
 .booking-form-container textarea:focus {
-    border-color: #D98FA3;
+    border-color: #f53166;
     box-shadow: 0 0 0 3px rgba(197, 164, 109, 0.12);
 }
 
